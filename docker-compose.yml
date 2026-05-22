@@ -1,0 +1,43 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: educore_postgres
+    restart: unless-stopped
+    env_file:
+      - .env.ubuntu
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - educore_postgres_data:/var/lib/postgresql/data
+    networks:
+      - educore_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: educore_api
+    restart: unless-stopped
+    env_file:
+      - .env.ubuntu
+    ports:
+      - "100.64.146.92:4000:4000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - educore_net
+
+volumes:
+  educore_postgres_data:
+
+networks:
+  educore_net:
+    driver: bridge

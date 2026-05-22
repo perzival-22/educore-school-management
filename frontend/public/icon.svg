@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">EduCore App Icon</title>
+  <desc id="desc">Blue rounded square with a white school building and gold doorway.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)" />
+  <path
+    d="M128 52 52 90v18h18v70H58v22h140v-22h-12v-70h18V90L128 52Zm-36 56h24v70H92v-70Zm48 0h24v70h-24v-70Z"
+    fill="#f8fafc"
+  />
+  <rect x="118" y="140" width="20" height="60" rx="6" fill="#fbbf24" />
+  <rect x="82" y="88" width="92" height="10" rx="5" fill="#bfdbfe" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">EduCore Maskable App Icon</title>
+  <desc id="desc">Maskable blue icon with a centered school building.</desc>
+  <defs>
+    <linearGradient id="maskBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#maskBg)" />
+  <circle cx="256" cy="256" r="168" fill="#eff6ff" opacity="0.12" />
+  <path
+    d="M256 132 132 194v28h28v116h-20v34h232v-34h-20V222h28v-28L256 132Zm-58 90h38v116h-38V222Zm80 0h38v116h-38V222Z"
+    fill="#f8fafc"
+  />
+  <rect x="246" y="276" width="20" height="96" rx="8" fill="#fbbf24" />
+  <rect x="182" y="188" width="148" height="14" rx="7" fill="#bfdbfe" />
+</svg>
